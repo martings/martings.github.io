@@ -16,6 +16,10 @@ Open http://127.0.0.1:4321/ (English) or http://127.0.0.1:4321/es/ (Spanish). St
 
 ## Editing
 
+### Local OpenDyslexic trial
+
+The `portfolio/opendyslexic-preview` branch uses self-hosted OpenDyslexic throughout both locales. Unmodified WOFF2 files from `@fontsource/opendyslexic` 5.3.0 and the SIL OFL license are in `assets/fonts/opendyslexic/`. Font faces live in `css/styles.css`; the final typography block adjusts heading sizes and spacing. The local server supports `font/woff2`. No npm installation or external font service is needed. Run `npm run build` and `npm run dev` to review EN `/` and ES `/es/`.
+
 - content/site.json: EN/ES editorial copy, public project URLs, the featured project, curated project groups, report links, teaching resources and verified publication metadata.
 - scripts/build.mjs: shared semantic template and URL migration map. Run build after changing content/templates.
 - css/styles.css: responsive design, focus states, reduced motion and print styles.

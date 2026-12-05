@@ -9,6 +9,6 @@ if (toggle && nav) {
   nav.addEventListener('click', event => { if (event.target.closest('a') && small.matches) { nav.dataset.collapsed = 'true'; toggle.setAttribute('aria-expanded', 'false'); } });
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && small.matches && toggle.getAttribute('aria-expanded') === 'true') { nav.dataset.collapsed = 'true'; toggle.setAttribute('aria-expanded', 'false'); toggle.focus(); } });
 }
-const language = document.querySelector('[data-language]');
-function syncLanguage() { if (language) { const target = new URL(language.getAttribute('href'), location.href); target.hash = location.hash; language.href = target.href; } }
+const language = document.querySelectorAll('[data-language]');
+function syncLanguage() { for (const link of language) { const target = new URL(link.getAttribute('href'), location.href); target.hash = location.hash; link.href = target.href; } }
 syncLanguage(); window.addEventListener('hashchange', syncLanguage);

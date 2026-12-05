@@ -1,0 +1,46 @@
+@font-face {
+  font-family:'OpenDyslexic';
+  src:url('../assets/fonts/opendyslexic/opendyslexic-latin-400-normal.woff2') format('woff2');
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face {
+  font-family:'OpenDyslexic';
+  src:url('../assets/fonts/opendyslexic/opendyslexic-latin-700-normal.woff2') format('woff2');
+  font-weight:700;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face {
+  font-family:'OpenDyslexic';
+  src:url('../assets/fonts/opendyslexic/opendyslexic-latin-400-italic.woff2') format('woff2');
+  font-weight:400;
+  font-style:italic;
+  font-display:swap;
+}
+@font-face {
+  font-family:'OpenDyslexic';
+  src:url('../assets/fonts/opendyslexic/opendyslexic-latin-700-italic.woff2') format('woff2');
+  font-weight:700;
+  font-style:italic;
+  font-display:swap;
+}
+:root { --serif:'OpenDyslexic','Segoe UI',Arial,sans-serif; --sans:'OpenDyslexic','Segoe UI',Arial,sans-serif; --mono:'OpenDyslexic',Consolas,monospace; }
+/* OpenDyslexic trial: preserve natural glyph spacing throughout the portfolio. */
+body { line-height:1.8; }
+h1,h2,h3,.project-row h4,.hero-lead,.eyebrow,.journal,.tags,.monogram { letter-spacing:normal; }
+.brand-spatial .monogram { font-family:var(--sans); letter-spacing:normal; font-size:30px; }
+.brand-spatial .hero h1 { font-size:clamp(32px,4.2vw,58px); line-height:1.35; }
+h2 { line-height:1.4; }
+.brand-spatial .hero-lead { line-height:1.6; }
+.project-row h4,h3 { line-height:1.5; }
+.about-grid>* { min-width:0; }
+h1,h2,h3 { overflow-wrap:anywhere; }
+.site-header { flex-wrap:wrap; padding-block:20px; }
+.site-header nav { flex-wrap:wrap; gap:16px; }
+.brand>span:last-child { line-height:1.6; }
+@media(max-width:650px) {
+  .brand-spatial .monogram { font-size:26px; }
+  .brand-spatial .hero h1 { font-size:32px; }
+}

@@ -1,6 +1,6 @@
 # Martín E. García Solá — scientific portfolio
 
-English-primary portfolio with a complete Spanish edition. Static HTML, CSS and a small progressive-enhancement script. GitHub Pages compatible; no runtime dependencies, external fonts, analytics or API keys.
+Spanish-first portfolio with a complete English edition and optional OpenDyslexic reading editions. Static HTML, CSS and a small progressive-enhancement script. GitHub Pages compatible; no runtime dependencies, external fonts, analytics or API keys.
 
 ## Local development
 
@@ -12,13 +12,15 @@ npm test
 npm run dev
 ```
 
-Open http://127.0.0.1:4321/ (English) or http://127.0.0.1:4321/es/ (Spanish). Stop the server with Ctrl+C. Directly opening index.html also works for the core content.
+Open http://127.0.0.1:4321/ (Spanish) or http://127.0.0.1:4321/en/ (English). Stop the server with Ctrl+C. Directly opening index.html also works for the core content.
 
 ## Editing
 
-### Local OpenDyslexic trial
+### Language and reading editions
 
-The `portfolio/opendyslexic-preview` branch uses self-hosted OpenDyslexic throughout both locales. Unmodified WOFF2 files from `@fontsource/opendyslexic` 5.3.0 and the SIL OFL license are in `assets/fonts/opendyslexic/`. Font faces live in `css/styles.css`; the final typography block adjusts heading sizes and spacing. The local server supports `font/woff2`. No npm installation or external font service is needed. Run `npm run build` and `npm run dev` to review EN `/` and ES `/es/`.
+The entry page / is Spanish with the original typography. /en/ is standard English. The header picker also offers Open Dislexic EN (/opendyslexic/en/) and Abriendo Dislexias ES (/opendyslexic/es/). Previously shared /es/ links still work. All editions work without JavaScript; the picker preserves the current section when JavaScript is available.
+
+Only the reading editions load css/opendyslexic.css. Unmodified WOFF2 files from @fontsource/opendyslexic 5.3.0 and the SIL OFL license live in assets/fonts/opendyslexic/. No external font service or installation step is needed.
 
 - content/site.json: EN/ES editorial copy, public project URLs, the featured project, curated project groups, report links, teaching resources and verified publication metadata.
 - scripts/build.mjs: shared semantic template and URL migration map. Run build after changing content/templates.
